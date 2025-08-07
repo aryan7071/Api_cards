@@ -1,0 +1,28 @@
+*{
+  margin: 0px;
+  padding: 0px;
+}
+
+
+.card{
+  border: 2px solid black;
+  max-width: 23vw;
+  padding: 2px;
+ 
+}
+
+.container{
+  display: flex;
+  gap: 34px;
+  flex-wrap: wrap;
+}
+
+nav, ul {
+  display: flex;
+  list-style: none;
+  gap: 10px;
+  color: white;
+  padding: 10px 5px;
+  background-color: rgb(146, 189, 189);
+  margin-bottom: 12px;
+}
